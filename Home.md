@@ -17,3 +17,13 @@ ON TIME is a local-first Android attendance tracker for swipe punches, shifts, r
 - [Wiki publishing](Wiki-Publishing): How to keep this handbook in sync with the repository.
 
 [Source repository](https://github.com/nandurpm/on-time) · [Official downloads](https://github.com/nandurpm/on-time/releases/latest)
+
+## Project quick reference
+
+A local-first Android attendance app with swipe punches, schedule-aware attendance, and optional cloud sync.
+
+For a quick upgrade check, open Profile → App updates, install over your existing production copy, then open History to confirm that existing records remain visible.
+
+Do not create a real attendance punch just to test an update. Use a disposable install for release testing. A signed emulator check does not verify phone notifications.
+
+[Maintained README](https://github.com/nandurpm/on-time#readme)
